@@ -1,1 +1,0 @@
-![DNAssist screenshot](https://github.com/dnassist/DNAssist/blob/master/DNAssist.gif)
