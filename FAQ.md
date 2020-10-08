@@ -1,8 +1,3 @@
-<style>
-a, body {
-	font-family: Arial; font-weight: 1
-}
-</style>
 <div style="background-color: #c0c0c0;">
 <b>1. File Management</b>
 </div>
@@ -1099,26 +1094,16 @@ The molar absorption coefficient of double stranded DNA less than 100bp in lengt
 The molar absorption coefficient of single stranded DNA longer than 100bp is calculated as:
 <br />
 <br />
-<table cellpadding="0" cellspacing="0" border="0">
-<tbody><tr>
-<td width="100"></td>
-<td>
+<div style="font-weight: normal; padding-left: 100px">
 27 × molecular weight
-</td>
-</tr>
-</tbody></table>
+</div>
 <br />
 <br />
 The molar absorption coefficient of double stranded DNA longer than 100bp is calculated as:<br />
 &nbsp;<br />
-<table cellpadding="0" cellspacing="0" border="0">
-<tbody><tr>
-<td width="100"></td>
-<td>
+<div style="font-weight: normal; padding-left: 100px">
 20 × molecular weight
-</td>
-</tr>
-</tbody></table>
+</div>
 <br />
 <br />
 The molar absorption coefficient of RNA is calculated as:
